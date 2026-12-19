@@ -1,5 +1,12 @@
 {
-  "version": "0.1.0",
-  "notes": "GECut Studio v0.1.0 — rilis pertama: editor video Sambungan Halus, 48 filter, 24 transisi, 29 frame, 30 template, Foto + Lagu dengan backsound otomatis.",
-  "packages": { "win": { "url": "https://api.geproductionstudio.my.id/unduh/gecut/0.1.0/GECut-Studio-Setup-0.1.0.exe", "sha256": "c550c803d520928f52e972fa190139d3552cb8c0d1d8de09cf6cebbbc7d9ff29", "sizeMB": 151 } }
+  "version": "0.1.1",
+  "notes": "GECut Studio desktop v0.1.1 — update sekarang paket kecil (±1,2 MB, bukan installer 151 MB): isi aplikasi diperbarui tanpa menyentuh ikon, shortcut, dan data proyekmu, lalu aplikasi membuka lagi sendiri. Updater diperkuat: unduhan rusak diulang otomatis, jendela progres terlihat, dan versi lama dipulihkan otomatis bila versi baru gagal jalan.",
+  "packages": {
+    "win": {
+      "kind": "exe",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.1.1/GECut-Studio-Update-0.1.1.exe",
+      "sha256": "19c67097331d2a3415f21543e46535c71db26cf015e5dc36342a2fe0cbc53275",
+      "sizeMB": 2
+    }
+  }
 }
