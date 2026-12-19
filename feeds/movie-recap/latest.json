@@ -1,11 +1,18 @@
 {
- "version": "0.1.6",
- "notes": "Casting pemeran diperbaiki: satu tokoh satu suara, hanya pemeran tercentang yang bicara, deteksi pemeran dari frame film (visual, estimasi) dan subtitle.",
+ "version": "0.1.7",
+ "notes": "Update kini paket kecil: unduhan ±1-3 MB (bukan 130 MB), rusak diulang otomatis, gagal jalan pulih otomatis. Ikon dan data aman.",
  "packages": {
   "win": {
-   "url": "https://api.geproductionstudio.my.id/unduh/movie-recap/0.1.6/GE-Movie-Recap-Setup-0.1.6.exe",
-   "sha256": "2c505ee792e946af6ddd486521baebeec2c4afc141ce9991916e273f46fa33e3",
-   "sizeMB": 130
+   "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/movie-recap-desktop-v0.1.7/GE-Movie-Recap-Update-0.1.7.exe",
+   "sha256": "20326d31819fb68afb768798a02f11bca384ce8a371e71610b4aadccbb8a9fc9",
+   "sizeMB": 1,
+   "kind": "exe-transisi"
+  },
+  "winAsar": {
+   "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/movie-recap-desktop-v0.1.7/GE-Movie-Recap-update-0.1.7.asar",
+   "sha256": "99a569df27010a1c00185a606a3a44cf18b3ae7ee1bf53844ee351b8c0a7ee03",
+   "sizeMB": 3,
+   "kind": "asar"
   }
  }
 }
