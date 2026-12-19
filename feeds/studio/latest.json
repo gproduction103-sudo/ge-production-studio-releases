@@ -1,18 +1,19 @@
 {
-  "notes": "Baru di v0.9.11 desktop / v0.6.3 HP: perbaikan pemasang update desktop + tombol Cek Update oranye jelas di bagian atas + lisensi dan token Panel Admin tersimpan permanen — cukup dimasukkan sekali, update tidak menghapus lisensi, token, project, dan data.",
+  "version": "0.9.13",
+  "notes": "Baru di v0.9.13 desktop / v0.6.3 HP: pemasang update paket kecil tanpa skrip, validasi folder portable dilonggarkan, aplikasi hanya menutup sesudah jendela pemasang terbukti jalan, gagal = versi lama dipulihkan otomatis. Lisensi, token Panel Admin, project, dan data tetap utuh.",
   "packages": {
+    "win": {
+      "kind": "exe-transisi",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/studio-v0.9.13/GE-Production-Studio-Update-0.9.13.exe",
+      "sha256": "273894ae2c525a82a9ef77192d4a745d736f1161fcfc199411efea3faeecfe25",
+      "sizeMB": 1
+    },
     "android": {
-      "notes": "GE Production Studio Android v0.6.3 — tombol Cek Update oranye jelas di atas + lisensi dan token Panel Admin tersimpan permanen, update tidak menghapus lisensi.",
+      "version": "0.6.3",
+      "url": "https://api.geproductionstudio.my.id/unduh/studio-android/0.6.3/GE-Production-Studio-Android-0.6.3.apk",
       "sha256": "122f7db0e34ffacb567b8ed662bcfac3fcdcbd9bbf0d3a5bc1f6d99ebebf1a47",
       "sizeMB": 1,
-      "url": "https://api.geproductionstudio.my.id/unduh/studio-android/0.6.3/GE-Production-Studio-Android-0.6.3.apk",
-      "version": "0.6.3"
-    },
-    "win": {
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/studio-v0.9.11/GE-Production-Studio-Windows-portable-0.9.11.zip",
-      "sha256": "ec77c5f55b17442d88bbdff3f86e93488c3c2124c67d12b58044b286d75aa188",
-      "sizeMB": 207
+      "notes": "GE Production Studio Android v0.6.3 — tombol Cek Update oranye jelas di atas + lisensi dan token Panel Admin tersimpan permanen, update tidak menghapus lisensi."
     }
-  },
-  "version": "0.9.11"
+  }
 }
