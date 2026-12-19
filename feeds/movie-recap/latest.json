@@ -1,10 +1,10 @@
 {
- "version": "0.1.4",
- "notes": "Suara Bahasa Indonesia tertanam offline (tanpa pasang voice Windows), 8 pemeran, voice tidak lagi bahasa Inggris, tombol Cek Update jelas di area atas, tulisan mengikuti voice.",
+ "version": "0.1.5",
+ "notes": "Variasi anti-berulang sidik channel + panel cek sebelum upload; update kini dicek berkala dan banner muncul otomatis walau aplikasi sudah terbuka.",
  "packages": {
   "win": {
-   "url": "https://api.geproductionstudio.my.id/unduh/movie-recap/0.1.4/GE-Movie-Recap-Setup-0.1.4.exe",
-   "sha256": "cb771978cfa00475d3d1266ecd1aa3e5266442fc6e148071a9e10c19cd2c97ef",
+   "url": "https://api.geproductionstudio.my.id/unduh/movie-recap/0.1.5/GE-Movie-Recap-Setup-0.1.5.exe",
+   "sha256": "69570f8824956232e372d987a521c31a1fe8dcf557a8ec04e8b2f5b1d2f500cf",
    "sizeMB": 129
   }
  }
