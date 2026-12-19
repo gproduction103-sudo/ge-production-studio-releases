@@ -1,1 +1,11 @@
-{"version":"0.1.3","notes":"Suara per tokoh berbeda (narator, pria, wanita, anak), tulisan mengikuti voice, narasi tidak kepotong, transisi lebih mulus, preview bersuara + Tes Voice/Backsound.","packages":{"win":{"url":"https://api.geproductionstudio.my.id/unduh/movie-recap/0.1.3/GE-Movie-Recap-Setup-0.1.3.exe","sha256":"8b18c31e45e56501cb3b14a89c9a42e83c22e69f0ecb88325b01d22ce97bf44e","sizeMB":109}}}
+{
+ "version": "0.1.4",
+ "notes": "Suara Bahasa Indonesia tertanam offline (tanpa pasang voice Windows), 8 pemeran, voice tidak lagi bahasa Inggris, tombol Cek Update jelas di area atas, tulisan mengikuti voice.",
+ "packages": {
+  "win": {
+   "url": "https://api.geproductionstudio.my.id/unduh/movie-recap/0.1.4/GE-Movie-Recap-Setup-0.1.4.exe",
+   "sha256": "cb771978cfa00475d3d1266ecd1aa3e5266442fc6e148071a9e10c19cd2c97ef",
+   "sizeMB": 129
+  }
+ }
+}
