@@ -1,11 +1,11 @@
 {
- "version": "0.1.5",
- "notes": "Variasi anti-berulang sidik channel + panel cek sebelum upload; update kini dicek berkala dan banner muncul otomatis walau aplikasi sudah terbuka.",
+ "version": "0.1.6",
+ "notes": "Casting pemeran diperbaiki: satu tokoh satu suara, hanya pemeran tercentang yang bicara, deteksi pemeran dari frame film (visual, estimasi) dan subtitle.",
  "packages": {
   "win": {
-   "url": "https://api.geproductionstudio.my.id/unduh/movie-recap/0.1.5/GE-Movie-Recap-Setup-0.1.5.exe",
-   "sha256": "69570f8824956232e372d987a521c31a1fe8dcf557a8ec04e8b2f5b1d2f500cf",
-   "sizeMB": 129
+   "url": "https://api.geproductionstudio.my.id/unduh/movie-recap/0.1.6/GE-Movie-Recap-Setup-0.1.6.exe",
+   "sha256": "2c505ee792e946af6ddd486521baebeec2c4afc141ce9991916e273f46fa33e3",
+   "sizeMB": 130
   }
  }
 }
