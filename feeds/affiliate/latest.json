@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "Contoh — ganti lewat tools/terbit-update.sh",
+  "packages": {
+    "win": {
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/affiliate-v1.0.0/GE-Affiliate-Studio-Setup-1.0.0.exe",
+      "sha256": "GANTI-DENGAN-SHA256-RILIS-SUNGGUHAN",
+      "sizeMB": 1
+    }
+  }
+}
