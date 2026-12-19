@@ -1,18 +1,1 @@
-{
- "version": "0.1.7",
- "notes": "Update kini paket kecil: unduhan ±1-3 MB (bukan 130 MB), rusak diulang otomatis, gagal jalan pulih otomatis. Ikon dan data aman.",
- "packages": {
-  "win": {
-   "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/movie-recap-desktop-v0.1.7/GE-Movie-Recap-Update-0.1.7.exe",
-   "sha256": "20326d31819fb68afb768798a02f11bca384ce8a371e71610b4aadccbb8a9fc9",
-   "sizeMB": 1,
-   "kind": "exe-transisi"
-  },
-  "winAsar": {
-   "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/movie-recap-desktop-v0.1.7/GE-Movie-Recap-update-0.1.7.asar",
-   "sha256": "99a569df27010a1c00185a606a3a44cf18b3ae7ee1bf53844ee351b8c0a7ee03",
-   "sizeMB": 3,
-   "kind": "asar"
-  }
- }
-}
+{"notes":"Perbaikan update: paket kecil ±1 MB kini menemukan folder instalasi sendiri dan menunggu file bebas, jadi benar-benar terpasang. Ikon dan data aman.","packages":{"win":{"kind":"exe-transisi","sha256":"d328385e136d81ca41f3906acdf5322c97b7d81b15d0a7c781299a398852f4a6","sizeMB":1,"url":"https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/movie-recap-desktop-v0.1.8/GE-Movie-Recap-Update-0.1.8.exe"},"winAsar":{"kind":"asar","sha256":"f4225a731c8faecd41cf5d0c76b5a951b3996efca1e4494718ad925bb4ac03f8","sizeMB":3,"url":"https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/movie-recap-desktop-v0.1.8/GE-Movie-Recap-update-0.1.8.asar"}},"version":"0.1.8"}
