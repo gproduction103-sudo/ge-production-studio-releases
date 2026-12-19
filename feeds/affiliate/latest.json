@@ -1,11 +1,1 @@
-{
-  "version": "1.0.0",
-  "notes": "Contoh — ganti lewat tools/terbit-update.sh",
-  "packages": {
-    "win": {
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/affiliate-v1.0.0/GE-Affiliate-Studio-Setup-1.0.0.exe",
-      "sha256": "GANTI-DENGAN-SHA256-RILIS-SUNGGUHAN",
-      "sizeMB": 1
-    }
-  }
-}
+{"notes":"Baru di v1.0.3: tombol Cek Update kini tampil jelas di web, desktop, dan HP — di samping nama aplikasi dan di layar utama, bukan cuma tulisan kecil di bawah.","packages":{"win":{"sha256":"91ef9caead1865bc6e4d05b0aa5d8904324baab08b5ebcade6e60eec0374c89a","sizeMB":110,"url":"https://api.geproductionstudio.my.id/unduh/affiliate/1.0.3/GE-Affiliate-Studio-Setup-1.0.3.exe"}},"version":"1.0.3"}
