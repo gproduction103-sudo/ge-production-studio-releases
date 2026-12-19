@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "notes": "Contoh — ganti lewat tools/terbit-update.sh",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/affiliate-android-v1.0.0/GE-Affiliate-Studio-Android-1.0.0.apk",
-  "sha256": "GANTI-DENGAN-SHA256-RILIS-SUNGGUHAN",
-  "sizeMB": 1
+  "version": "1.0.2",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/affiliate-android-v1.0.2/GE-Affiliate-Studio-Android-1.0.2.apk",
+  "sha256": "a8ddf4fad2bcd14e58042bc1238c476df24efbf0772645fdc0cf231ce10b2a26",
+  "sizeMB": 1,
+  "notes": "GE Affiliate Studio Android v1.0.2 — tombol unduh file aplikasi dihilangkan."
 }
