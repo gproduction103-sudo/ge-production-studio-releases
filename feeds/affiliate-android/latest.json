@@ -1,7 +1,1 @@
-{
-  "version": "1.0.2",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/affiliate-android-v1.0.2/GE-Affiliate-Studio-Android-1.0.2.apk",
-  "sha256": "a8ddf4fad2bcd14e58042bc1238c476df24efbf0772645fdc0cf231ce10b2a26",
-  "sizeMB": 1,
-  "notes": "GE Affiliate Studio Android v1.0.2 — tombol unduh file aplikasi dihilangkan."
-}
+{"version":"1.0.3","url":"https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/affiliate-android-v1.0.3/GE-Affiliate-Studio-Android-1.0.3.apk","sha256":"d7fa03a4470f94dfc4325612aa4d9c1ed66b605a6fe538f5180634a2a33fdefe","sizeMB":1,"notes":"GE Affiliate Studio Android v1.0.3 — tombol Cek Update kini tampil jelas di layar utama."}
