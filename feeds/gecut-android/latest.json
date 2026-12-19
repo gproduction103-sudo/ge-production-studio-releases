@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "notes": "GECut Studio v0.1.0 — rilis pertama: editor video Sambungan Halus, 48 filter, 24 transisi, 29 frame, 30 template, Foto + Lagu dengan backsound otomatis.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.1.0/GECut-Studio-Android-0.1.0.apk",
-  "sha256": "acd9393c5f891d93c8cd6334fd25d97fa22f8ff91f32a164506bd8eb4546a99d",
+  "version": "0.1.1",
+  "notes": "GECut Studio v0.1.1 — tampilan HP baru model CapCut: layar awal dengan template tren, editor dengan toolbar bawah dan panel lembar, timeline ringkas, keadaan kosong cantik.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.1.1/GECut-Studio-Android-0.1.1.apk",
+  "sha256": "2086c8f1154de63bec9bb7adc86d07337cc642fd32044e04b3b00de51628a664",
   "sizeMB": 2
 }
