@@ -1,0 +1,11 @@
+{
+  "version": "0.1.2",
+  "notes": "Contoh — ganti lewat tools/terbit-update.sh",
+  "packages": {
+    "win": {
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/movie-recap-v0.1.2/GE-Movie-Recap-Setup-0.1.2.exe",
+      "sha256": "GANTI-DENGAN-SHA256-RILIS-SUNGGUHAN",
+      "sizeMB": 1
+    }
+  }
+}
