@@ -1,11 +1,18 @@
 {
-  "version": "0.0.0",
-  "notes": "Contoh — ganti lewat tools/terbit-update.sh",
+  "version": "0.9.7",
+  "notes": "Baru di v0.9.7 desktop / v0.6.0 HP: katalog momen legal Pixabay di menu Top Ranking Momen — 13 kategori + kata kunci, Pakai Langsung masuk ranking, tanpa kredit (perlu internet + lisensi aktif).",
   "packages": {
     "win": {
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/studio-v0.0.0/GE-Production-Studio-win-portable-0.0.0.zip",
-      "sha256": "GANTI-DENGAN-SHA256-RILIS-SUNGGUHAN",
-      "sizeMB": 1
+      "url": "https://api.geproductionstudio.my.id/unduh/studio/0.9.7/GE-Production-Studio-Windows-portable-0.9.7.zip",
+      "sha256": "ba18f8c5c26e2acef2d0797e7b3aed06152703a0c432de3d6bc4f8528c56a3c8",
+      "sizeMB": 207
+    },
+    "android": {
+      "version": "0.6.0",
+      "url": "https://api.geproductionstudio.my.id/unduh/studio-android/0.6.0/GE-Production-Studio-Android-0.6.0.apk",
+      "sha256": "9105c1fa5634962a548b5f2f3172581ce9baa9d9c38d44da68f054edfff873c8",
+      "sizeMB": 1,
+      "notes": "GE Production Studio Android v0.6.0 — katalog momen legal Pixabay di Top Ranking Momen."
     }
   }
 }
