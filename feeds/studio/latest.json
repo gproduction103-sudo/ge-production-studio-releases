@@ -1,18 +1,18 @@
 {
-  "version": "0.9.8",
-  "notes": "Baru di v0.9.8 desktop / v0.6.1 HP: lisensi tersimpan permanen — cukup dimasukkan sekali, update tidak menghapus lisensi, project, dan data.",
+  "version": "0.9.9",
+  "notes": "Baru di v0.9.9 desktop / v0.6.2 HP: tombol Cek Update oranye jelas di bagian atas + lisensi tersimpan permanen — cukup dimasukkan sekali, update tidak menghapus lisensi, project, dan data.",
   "packages": {
     "win": {
-      "url": "https://api.geproductionstudio.my.id/unduh/studio/0.9.8/GE-Production-Studio-Windows-portable-0.9.8.zip",
-      "sha256": "d6daab873e1af7a80ea9d6c146c4ff309e079490c0fb0d422e9c7578b7c93fdb",
+      "url": "https://api.geproductionstudio.my.id/unduh/studio/0.9.9/GE-Production-Studio-Windows-portable-0.9.9.zip",
+      "sha256": "46ba88f699817647ae29419d5fcc2b78a69820ee4190061473334a170bc820c5",
       "sizeMB": 207
     },
     "android": {
-      "version": "0.6.1",
-      "url": "https://api.geproductionstudio.my.id/unduh/studio-android/0.6.1/GE-Production-Studio-Android-0.6.1.apk",
-      "sha256": "eff0fa7f106b9514dc357bc81c968c6954791fc558535ab6cb7c269ef51b33a1",
+      "version": "0.6.2",
+      "url": "https://api.geproductionstudio.my.id/unduh/studio-android/0.6.2/GE-Production-Studio-Android-0.6.2.apk",
+      "sha256": "694beb32ee8b6d6efe5ad459164fd8566476eb41242cd73c9ff32bba58e19372",
       "sizeMB": 1,
-      "notes": "GE Production Studio Android v0.6.1 — lisensi tersimpan permanen, update tidak menghapus lisensi."
+      "notes": "GE Production Studio Android v0.6.2 — tombol Cek Update oranye jelas di atas + lisensi tersimpan permanen, update tidak menghapus lisensi."
     }
   }
 }
