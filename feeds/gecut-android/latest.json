@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "notes": "GECut Studio v0.1.1 — tampilan HP baru model CapCut: layar awal dengan template tren, editor dengan toolbar bawah dan panel lembar, timeline ringkas, keadaan kosong cantik.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.1.1/GECut-Studio-Android-0.1.1.apk",
-  "sha256": "2086c8f1154de63bec9bb7adc86d07337cc642fd32044e04b3b00de51628a664",
-  "sizeMB": 2
+  "version": "0.2.0",
+  "notes": "GECut Studio v0.2.0 — versi fitur besar: menu Story (bahan Pixabay + 364 kata bijak/motivasi Islam/Gen Z, 10 font, caption viral, teks bebas dipindah & diubah ukuran), Playlist GE Production + layar Sedang Diputar visualizer, visualizer editor 15 gaya, 68 filter/49 frame/45 template/preset tren, Hubung YouTube + akun gratis, mode offline, tombol Update satu klik.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.0/GECut-Studio-Android-0.2.0.apk",
+  "sha256": "b7c8a0a50e337b56ccb7e384200a1146be7e8df9656caff66588142a68a1cfec",
+  "sizeMB": 5
 }
