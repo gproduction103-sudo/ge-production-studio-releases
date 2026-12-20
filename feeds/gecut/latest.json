@@ -1,11 +1,11 @@
 {
-  "version": "0.2.2",
-  "notes": "GECut Studio v0.2.2 — HP simpel: Story/Playlist/Lisensi di layar awal satu ketuk, Playlist gaya Spotify memutar lagu GE FULL utuh tanpa potongan (streaming remaster, tersimpan offline sesudah diputar/diunduh; hook hanya untuk Pakai untuk Story), galeri 15 gaya visualizer bisa diganti sesuai keinginan.",
+  "version": "0.2.3",
+  "notes": "GECut Studio v0.2.3 — menu Photobooth & Kolase baru (24 frame, 1-8 kotak, klip bergerak lalu membeku otomatis di angle terbaik, kolase latar blur, caption otomatis), katalog playlist dinamis 67 lagu GE full utuh remaster dari server (terus bertambah tanpa update aplikasi), galeri gaya visualizer jelas di HP tinggal ketuk ganti, lirik karaoke tersinkron baris-per-baris 8 lagu contoh.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.2/GECut-Studio-Update-0.2.2.exe",
-      "sha256": "dc0dda09c72c2f402fc7e5b6d5728f5a242f83dfa487d981d352e89d70c13adf",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.3/GECut-Studio-Update-0.2.3.exe",
+      "sha256": "de6ad490c44e57c9035d6711aad8710d206582216c7457b15dd0b80ccdb2fdc1",
       "sizeMB": 5
     }
   }
