@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
-  "notes": "GECut Studio v0.2.4 — menu 🤲 Doa & Dzikir baru (36 doa bersumber termasuk Ramadan/Lebaran, cari ayat Al-Quran pakai kata kunci mood seperti rindu ibu/sedih/kesusahan, Arab kata-per-kata + terjemahan + sumber, suara qari 6 pilihan ikut ekspor, suara adzan, mode sinematis + kata-kata relate, background foto/video sendiri atau stok estetik yang sudah dipakai hilang diganti baru) + menu 📖 Al-Quran khusus membaca (30 juz/114 surah, audio qari per ayat, penanda terakhir dibaca, dari ayat langsung buat video doa) + ikon desktop baru gunting ungu-pink.",
+  "version": "0.2.5",
+  "notes": "GECut Studio v0.2.5 — perbaikan suara Story di HP: ketuk Putar backsound langsung bunyi (audio tidak lagi terkunci graph yang belum terbuka di Android), status jujur + tombol Coba Lagi Suara bila gagal, volume backsound lebih jelas, bahan video stok dibisukan agar lagu utama terdengar. Tulisan kredit sumber background ditutup — tidak menumpuk di video, nama sumber bahan tidak tampil di UI utama. Ikon desktop gunting ungu-pink tetap ikut.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.4/GECut-Studio-Update-0.2.4.exe",
-      "sha256": "7e368b005eb9c67f5da72ea08ba30c85ea202bd62ed245d72ed384635552f6d2",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.5/GECut-Studio-Update-0.2.5.exe",
+      "sha256": "37903517f31385620ff5ad803907f09c31c9846607f4a70f3a7d0c737056bc57",
       "sizeMB": 5
     }
   }
