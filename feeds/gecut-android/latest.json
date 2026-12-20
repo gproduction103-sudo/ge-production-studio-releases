@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
-  "notes": "GECut Studio v0.3.1 — perbaikan label versi: satu sumber versi untuk web, desktop Windows, dan HP Android, jadi badge tidak lagi tertinggal di versi lama (\"v0.2.7 • Desktop\" padahal sudah terpasang yang baru). Banner sesudah update sekarang menyebut versi yang benar-benar terpasang dua kali (\"Update v0.3.1 berhasil dipasang. Selamat memakai GECut Studio v0.3.1.\"). Splash, label HP, badge, dan status \"Sudah versi terbaru\" semua dari konstanta versi yang sama. Fitur sama seperti v0.3.0: mode Demo 5x bikin video tanpa watermark, lisensi Pro/Mode Pemilik ekspor tanpa batas.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.3.1/GECut-Studio-Android-0.3.1.apk",
-  "sha256": "6aff445381d20604a24c001d6f74d06fc5321d70ddefeae531f0b4a2a955b5ae",
+  "version": "0.3.2",
+  "notes": "GECut Studio v0.3.2 — Beranda desktop/web layar lebar penuh warna: aplikasi dibuka di Beranda dengan kartu menu besar Story, Playlist, Photobooth, Doa & Dzikir, Al-Quran, Editor, Foto+Lagu, Lisensi, versi besar v0.3.2, klik kartu masuk menu, tombol Beranda untuk kembali. Perbaikan updater desktop anti-loop: pemasang membuka versi baru dan menunggu tanda sehat v0.3.2 sebelum menyatakan berhasil; bila tanda sehat tidak muncul, versi lama dipulihkan otomatis dan kegagalan dilaporkan jujur, tidak ada banner berhasil palsu. Label versi dari package.json di dalam app.asar, paket dibangun dari app.asar segar terverifikasi isinya. Demo 5x dan lisensi Pro/Mode Pemilik sama seperti v0.3.1.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.3.2/GECut-Studio-Android-0.3.2.apk",
+  "sha256": "9632355bcc4a5791cbff90e564b03cdd20c83dbdc8f051d65c1b767c62665a37",
   "sizeMB": 5
 }
