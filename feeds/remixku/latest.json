@@ -1,18 +1,1 @@
-{
- "version": "0.1.8",
- "notes": "Baru di v0.1.8: hasil klik Masuk Mode Pemilik dan Buat Kunci Pembeli tampil sebagai banner besar 👑 MODE PEMILIK AKTIF / ❌ GAGAL tepat di kartu Mode Pemilik (sebelumnya pesan tampil jauh di kartu atas sehingga tidak terlihat), token hasil tempel dibersihkan dari spasi/enter dan karakter tak terlihat sebelum diperiksa server, tombol 👁 Lihat token untuk memastikan isi token. Lisensi GE RemixKu Studio tetap: satu lisensi web + desktop + HP, aktivasi kunci RK-, mode demo Preview 45 detik, unduh WAV/MP3 penuh sesudah lisensi aktif, masa tenggang offline 7 hari. Paket 1 Bulan Rp29.000 / 3 Bulan Rp69.000 / 6 Bulan Rp99.000 / Lifetime Rp249.000, Promo Launching sampai 31 Desember 2026 Rp19.000/49.000/79.000/199.000. Pesan via WhatsApp 085175425058. Update satu klik 🔄 tetap: jendela pemasang menulis ✅ SELESAI — update berhasil dipasang, tombol Selesai & Tutup, jendela menutup sendiri dan aplikasi membuka lagi di versi baru tanpa klik. DJ Slowbass BARU tetap paling depan.",
- "packages": {
-  "win": {
-   "kind": "exe-transisi",
-   "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/remixku-v0.1.8/GE-RemixKu-Studio-Pasang-Update-0.1.8.exe",
-   "sha256": "1cf19c7e823f92e0c274344ccd5d267d33f6bdd7a50a7f2daac97364c7efb0a6",
-   "sizeMB": 0.17
-  },
-  "winAsar": {
-   "kind": "asar",
-   "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/remixku-v0.1.8/GE-RemixKu-Studio-update-0.1.8.asar",
-   "sha256": "965f900a4131558b0f85422cb566776527a789a87d69d806fcd5eb167ddfceab",
-   "sizeMB": 0.3
-  }
- }
-}
+{"version":"0.1.9","notes":"Baru di v0.1.9: Buat Kunci Pembeli sesudah Mode Pemilik langsung tanpa isi token ulang. Update satu klik, jendela Selesai. Lisensi web+desktop+HP 29/69/99/249rb promo 19/49/79/199rb s.d. 31 Des 2026. WA 085175425058.","packages":{"win":{"kind":"exe-transisi","url":"https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/remixku-v0.1.9/GE-RemixKu-Studio-Pasang-Update-0.1.9.exe","sha256":"686e8010c85e3b78f3408f26f0df706495e72bdfaa59e159ec0ae640d0cfcd83","sizeMB":0.17},"winAsar":{"kind":"asar","url":"https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/remixku-v0.1.9/GE-RemixKu-Studio-update-0.1.9.asar","sha256":"7e9421cf4c85b018cfb6cc48b5430c567752032b0d0d8ace77edb95d8e9c0c67","sizeMB":0.31}}}
