@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
-  "notes": "GECut Studio v0.2.9 — tampilan web & desktop dipercantik lagi: menu grid warna-warni 8 menu di panel kiri (Story, Playlist, Photobooth, Doa, Al-Quran, Editor, Foto+Lagu, Lisensi) sekali klik langsung ke menunya, topbar kaca gradasi ungu-pink-hijau dengan logo gradasi, kartu panel beraksen warna per menu, preview berpola titik dengan cahaya pink, transport kaca, timeline dan playlist folder lebih hidup, hover terangkat. Termasuk poles HP v0.2.8, playlist folder, suara Story HP, backsound Doa.",
+  "version": "0.3.0",
+  "notes": "GECut Studio v0.3.0 — mode Demo 5x bikin video: tombol Coba Demo Dulu di home HP, topbar web/desktop, dan panel Lisensi memasang proyek contoh (3 foto bawaan + teks + filter + backsound) sekali klik. Tanpa lisensi maks. 5x ekspor berhasil (Editor, Story, Photobooth, Doa & Dzikir, Foto+Lagu) tanpa watermark, sisa Demo tersisa X/5 tampil di home, topbar, panel Lisensi, dan sebelum ekspor; habis ekspor terblokir dengan ajakan beli lynk.id/gedigitalstudio + WA 085175425058. Lisensi Pro/Mode Pemilik aktif = ekspor tanpa batas. Sama persis di web, desktop Windows, dan HP Android (satu sumber UI). Termasuk poles lebar v0.2.9 dan poles HP v0.2.8.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.9/GECut-Studio-Update-0.2.9.exe",
-      "sha256": "d23c87e0c910c9867881154547df62337ed148bbcbba65cd74ab4c71608b20d8",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.3.0/GECut-Studio-Update-0.3.0.exe",
+      "sha256": "2725431b9f4a0fdf441380e3e82e5d6b6d3bf98f82c293ef64d9d4880ea3dc25",
       "sizeMB": 5
     }
   }
