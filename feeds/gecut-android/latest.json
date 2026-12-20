@@ -1,7 +1,7 @@
 {
-  "version": "0.2.7",
-  "notes": "GECut Studio v0.2.7 — playlist rapi berbentuk folder: lagu tersimpan di folder Semua Lagu GE, Favorit, Unduhan Offline, dan per mood (Galau, Jedag Jedug/DJ, Romantis, Ceria, Aesthetic), klik folder baru daftar lagunya tampil di area scroll terbatas, jadi 293 lagu tidak memanjangkan halaman di web, desktop, dan HP. Pencarian langsung menyaring semua lagu. Tampilan lebar web/desktop dipoles rapi dan enak dipandang (topbar seragam, kartu panel, kontras dan jarak konsisten), tombol Putar preview tidak tertutup toolbar timeline. Termasuk perbaikan suara Story HP dan backsound sinematik Doa yang mengecil saat ngaji.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.7/GECut-Studio-Android-0.2.7.apk",
-  "sha256": "81ae54ff6822033a61ee4d38f9f79c4fd5a268cb8895caae1a3ce4158482c345",
+  "version": "0.2.8",
+  "notes": "GECut Studio v0.2.8 \u2014 tampilan dipoles lagi sebagus mungkin: home HP kartu menu warna-warni dengan ikon kaca dan hero lebih hidup, Story kartu terangkat saat disentuh, Doa & Al-Quran aksen zamrud-emas, Photobooth aksen pink-violet, editor preview berbingkai cahaya dan transport berbentuk kapsul, tombol terasa hidup saat diketuk, fokus keyboard jelas. Termasuk playlist folder rapi, perbaikan suara Story HP, dan backsound sinematik Doa.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.8/GECut-Studio-Android-0.2.8.apk",
+  "sha256": "3a5803695e8d3481ee37be2835297cf45eabeeb7a95b4a12ac4708e77e2ff274",
   "sizeMB": 5
 }
