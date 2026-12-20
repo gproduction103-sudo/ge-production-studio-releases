@@ -1,7 +1,7 @@
 {
-  "version": "0.2.6",
-  "notes": "GECut Studio v0.2.6 — perbaikan suara Story di HP putaran kedua: suara preview HP sekarang diputar langsung tanpa graph audio yang bisa dibisukan WebView Android, tombol Putar langsung berubah Berhenti saat video jalan, lagu katalog yang gagal diambil otomatis diganti backsound bawaan supaya story tidak bisu, baris diagnostik suara tampil di preview (sumber lagu + status), ekspor HP memakai buffer audio ter-decode. Playlist HP juga bunyi langsung, visualizer tetap bereaksi sungguhan.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.6/GECut-Studio-Android-0.2.6.apk",
-  "sha256": "eac82075cb0e4ed8978cd302448ed178b9e9211f44ce503b8e3eb913931a431e",
+  "version": "0.2.7",
+  "notes": "GECut Studio v0.2.7 — playlist rapi berbentuk folder: lagu tersimpan di folder Semua Lagu GE, Favorit, Unduhan Offline, dan per mood (Galau, Jedag Jedug/DJ, Romantis, Ceria, Aesthetic), klik folder baru daftar lagunya tampil di area scroll terbatas, jadi 293 lagu tidak memanjangkan halaman di web, desktop, dan HP. Pencarian langsung menyaring semua lagu. Tampilan lebar web/desktop dipoles rapi dan enak dipandang (topbar seragam, kartu panel, kontras dan jarak konsisten), tombol Putar preview tidak tertutup toolbar timeline. Termasuk perbaikan suara Story HP dan backsound sinematik Doa yang mengecil saat ngaji.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.7/GECut-Studio-Android-0.2.7.apk",
+  "sha256": "81ae54ff6822033a61ee4d38f9f79c4fd5a268cb8895caae1a3ce4158482c345",
   "sizeMB": 5
 }
