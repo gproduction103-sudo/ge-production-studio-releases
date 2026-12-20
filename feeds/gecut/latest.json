@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
-  "notes": "GECut Studio v0.2.3 — menu Photobooth & Kolase baru (24 frame, 1-8 kotak, klip bergerak lalu membeku otomatis di angle terbaik, kolase latar blur, caption otomatis), katalog playlist dinamis 67 lagu GE full utuh remaster dari server (terus bertambah tanpa update aplikasi), galeri gaya visualizer jelas di HP tinggal ketuk ganti, lirik karaoke tersinkron baris-per-baris 8 lagu contoh.",
+  "version": "0.2.4",
+  "notes": "GECut Studio v0.2.4 — menu 🤲 Doa & Dzikir baru (36 doa bersumber termasuk Ramadan/Lebaran, cari ayat Al-Quran pakai kata kunci mood seperti rindu ibu/sedih/kesusahan, Arab kata-per-kata + terjemahan + sumber, suara qari 6 pilihan ikut ekspor, suara adzan, mode sinematis + kata-kata relate, background foto/video sendiri atau stok estetik yang sudah dipakai hilang diganti baru) + menu 📖 Al-Quran khusus membaca (30 juz/114 surah, audio qari per ayat, penanda terakhir dibaca, dari ayat langsung buat video doa) + ikon desktop baru gunting ungu-pink.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.3/GECut-Studio-Update-0.2.3.exe",
-      "sha256": "de6ad490c44e57c9035d6711aad8710d206582216c7457b15dd0b80ccdb2fdc1",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.4/GECut-Studio-Update-0.2.4.exe",
+      "sha256": "7e368b005eb9c67f5da72ea08ba30c85ea202bd62ed245d72ed384635552f6d2",
       "sizeMB": 5
     }
   }
