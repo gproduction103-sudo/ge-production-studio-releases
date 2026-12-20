@@ -1,7 +1,7 @@
 {
-  "version": "0.2.8",
-  "notes": "GECut Studio v0.2.8 \u2014 tampilan dipoles lagi sebagus mungkin: home HP kartu menu warna-warni dengan ikon kaca dan hero lebih hidup, Story kartu terangkat saat disentuh, Doa & Al-Quran aksen zamrud-emas, Photobooth aksen pink-violet, editor preview berbingkai cahaya dan transport berbentuk kapsul, tombol terasa hidup saat diketuk, fokus keyboard jelas. Termasuk playlist folder rapi, perbaikan suara Story HP, dan backsound sinematik Doa.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.8/GECut-Studio-Android-0.2.8.apk",
-  "sha256": "3a5803695e8d3481ee37be2835297cf45eabeeb7a95b4a12ac4708e77e2ff274",
+  "version": "0.2.9",
+  "notes": "GECut Studio v0.2.9 — tampilan web & desktop dipercantik lagi: menu grid warna-warni 8 menu di panel kiri (Story, Playlist, Photobooth, Doa, Al-Quran, Editor, Foto+Lagu, Lisensi) sekali klik langsung ke menunya, topbar kaca gradasi ungu-pink-hijau dengan logo gradasi, kartu panel beraksen warna per menu, preview berpola titik dengan cahaya pink, transport kaca, timeline dan playlist folder lebih hidup, hover terangkat. Termasuk poles HP v0.2.8, playlist folder, suara Story HP, backsound Doa.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.9/GECut-Studio-Android-0.2.9.apk",
+  "sha256": "2daa7bae49a644f7bece936cb6f98f0459a845c25b57dc88b93a46752ad64999",
   "sizeMB": 5
 }
