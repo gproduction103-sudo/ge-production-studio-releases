@@ -1,12 +1,12 @@
 {
-  "version": "0.1.1",
-  "notes": "GECut Studio desktop v0.1.1 — update sekarang paket kecil (±1,2 MB, bukan installer 151 MB): isi aplikasi diperbarui tanpa menyentuh ikon, shortcut, dan data proyekmu, lalu aplikasi membuka lagi sendiri. Updater diperkuat: unduhan rusak diulang otomatis, jendela progres terlihat, dan versi lama dipulihkan otomatis bila versi baru gagal jalan.",
+  "version": "0.2.0",
+  "notes": "GECut Studio v0.2.0 — versi fitur besar: menu Story (bahan Pixabay + 364 kata bijak/motivasi Islam/Gen Z, 10 font, caption viral, teks bebas dipindah & diubah ukuran), Playlist GE Production + layar Sedang Diputar visualizer, visualizer editor 15 gaya, 68 filter/49 frame/45 template/preset tren, Hubung YouTube + akun gratis, mode offline, tombol Update satu klik.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.1.1/GECut-Studio-Update-0.1.1.exe",
-      "sha256": "19c67097331d2a3415f21543e46535c71db26cf015e5dc36342a2fe0cbc53275",
-      "sizeMB": 2
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.0/GECut-Studio-Update-0.2.0.exe",
+      "sha256": "7a3665fb5426b8db49164b0635229bce71d49dbb84a664cb228b274f8f5bcd39",
+      "sizeMB": 5
     }
   }
 }
