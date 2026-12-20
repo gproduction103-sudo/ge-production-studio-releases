@@ -1,11 +1,11 @@
 {
-  "version": "0.2.7",
-  "notes": "GECut Studio v0.2.7 — playlist rapi berbentuk folder: lagu tersimpan di folder Semua Lagu GE, Favorit, Unduhan Offline, dan per mood (Galau, Jedag Jedug/DJ, Romantis, Ceria, Aesthetic), klik folder baru daftar lagunya tampil di area scroll terbatas, jadi 293 lagu tidak memanjangkan halaman di web, desktop, dan HP. Pencarian langsung menyaring semua lagu. Tampilan lebar web/desktop dipoles rapi dan enak dipandang (topbar seragam, kartu panel, kontras dan jarak konsisten), tombol Putar preview tidak tertutup toolbar timeline. Termasuk perbaikan suara Story HP dan backsound sinematik Doa yang mengecil saat ngaji.",
+  "version": "0.2.8",
+  "notes": "GECut Studio v0.2.8 \u2014 tampilan dipoles lagi sebagus mungkin: home HP kartu menu warna-warni dengan ikon kaca dan hero lebih hidup, Story kartu terangkat saat disentuh, Doa & Al-Quran aksen zamrud-emas, Photobooth aksen pink-violet, editor preview berbingkai cahaya dan transport berbentuk kapsul, tombol terasa hidup saat diketuk, fokus keyboard jelas. Termasuk playlist folder rapi, perbaikan suara Story HP, dan backsound sinematik Doa.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.7/GECut-Studio-Update-0.2.7.exe",
-      "sha256": "e04d053798811ac25b7240e6b00e0238359cf8eeb599b7f82a05dcc009316c1d",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.8/GECut-Studio-Update-0.2.8.exe",
+      "sha256": "6990c7e3f55eccabe46702ef0c5a63ec93330a3effb9431d183f955767c4e5d3",
       "sizeMB": 5
     }
   }
