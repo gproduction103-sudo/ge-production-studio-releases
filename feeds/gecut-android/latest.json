@@ -1,7 +1,7 @@
 {
-  "version": "0.3.2",
-  "notes": "GECut Studio v0.3.2 — Beranda desktop/web layar lebar penuh warna: aplikasi dibuka di Beranda dengan kartu menu besar Story, Playlist, Photobooth, Doa & Dzikir, Al-Quran, Editor, Foto+Lagu, Lisensi, versi besar v0.3.2, klik kartu masuk menu, tombol Beranda untuk kembali. Perbaikan updater desktop anti-loop: pemasang membuka versi baru dan menunggu tanda sehat v0.3.2 sebelum menyatakan berhasil; bila tanda sehat tidak muncul, versi lama dipulihkan otomatis dan kegagalan dilaporkan jujur, tidak ada banner berhasil palsu. Label versi dari package.json di dalam app.asar, paket dibangun dari app.asar segar terverifikasi isinya. Demo 5x dan lisensi Pro/Mode Pemilik sama seperti v0.3.1.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.3.2/GECut-Studio-Android-0.3.2.apk",
-  "sha256": "9632355bcc4a5791cbff90e564b03cdd20c83dbdc8f051d65c1b767c62665a37",
+  "version": "0.3.3",
+  "notes": "Playlist HP offline + tetap bunyi saat layar dikunci, kontrol headset & notifikasi",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.3.3/GECut-Studio-Android-0.3.3.apk",
+  "sha256": "f5b95e99ce944099a23b84f7b0d8097245ebd2fa81b34b6707163f0bb32ef64b",
   "sizeMB": 5
 }
