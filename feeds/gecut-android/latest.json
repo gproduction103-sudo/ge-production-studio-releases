@@ -1,7 +1,7 @@
 {
-  "version": "0.2.2",
-  "notes": "GECut Studio v0.2.2 — HP simpel: Story/Playlist/Lisensi di layar awal satu ketuk, Playlist gaya Spotify memutar lagu GE FULL utuh tanpa potongan (streaming remaster, tersimpan offline sesudah diputar/diunduh; hook hanya untuk Pakai untuk Story), galeri 15 gaya visualizer bisa diganti sesuai keinginan.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.2/GECut-Studio-Android-0.2.2.apk",
-  "sha256": "6b6529330332930a12c559e7f1eaa09e8b97fb66e3518752b87af22ee8f5477b",
+  "version": "0.2.3",
+  "notes": "GECut Studio v0.2.3 — menu Photobooth & Kolase baru (24 frame, 1-8 kotak, klip bergerak lalu membeku otomatis di angle terbaik, kolase latar blur, caption otomatis), katalog playlist dinamis 67 lagu GE full utuh remaster dari server (terus bertambah tanpa update aplikasi), galeri gaya visualizer jelas di HP tinggal ketuk ganti, lirik karaoke tersinkron baris-per-baris 8 lagu contoh.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.3/GECut-Studio-Android-0.2.3.apk",
+  "sha256": "5a393b640ae8e74562283dd5785bbfa9e05d78da637a4119557bd305aecf19db",
   "sizeMB": 5
 }
