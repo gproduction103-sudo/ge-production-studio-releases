@@ -1,7 +1,7 @@
 {
-  "version": "0.2.3",
-  "notes": "GECut Studio v0.2.3 — menu Photobooth & Kolase baru (24 frame, 1-8 kotak, klip bergerak lalu membeku otomatis di angle terbaik, kolase latar blur, caption otomatis), katalog playlist dinamis 67 lagu GE full utuh remaster dari server (terus bertambah tanpa update aplikasi), galeri gaya visualizer jelas di HP tinggal ketuk ganti, lirik karaoke tersinkron baris-per-baris 8 lagu contoh.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.3/GECut-Studio-Android-0.2.3.apk",
-  "sha256": "5a393b640ae8e74562283dd5785bbfa9e05d78da637a4119557bd305aecf19db",
+  "version": "0.2.4",
+  "notes": "GECut Studio v0.2.4 — menu 🤲 Doa & Dzikir baru (36 doa bersumber termasuk Ramadan/Lebaran, cari ayat Al-Quran pakai kata kunci mood seperti rindu ibu/sedih/kesusahan, Arab kata-per-kata + terjemahan + sumber, suara qari 6 pilihan ikut ekspor, suara adzan, mode sinematis + kata-kata relate, background foto/video sendiri atau stok estetik yang sudah dipakai hilang diganti baru) + menu 📖 Al-Quran khusus membaca (30 juz/114 surah, audio qari per ayat, penanda terakhir dibaca, dari ayat langsung buat video doa) + ikon desktop baru gunting ungu-pink.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.4/GECut-Studio-Android-0.2.4.apk",
+  "sha256": "1fc4bb15736de0a09d8e9790c2161f26e2511adc53d4a58ffd1f0e155eda2493",
   "sizeMB": 5
 }
