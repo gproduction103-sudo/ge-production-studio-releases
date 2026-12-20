@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "GECut Studio v0.2.8 \u2014 tampilan dipoles lagi sebagus mungkin: home HP kartu menu warna-warni dengan ikon kaca dan hero lebih hidup, Story kartu terangkat saat disentuh, Doa & Al-Quran aksen zamrud-emas, Photobooth aksen pink-violet, editor preview berbingkai cahaya dan transport berbentuk kapsul, tombol terasa hidup saat diketuk, fokus keyboard jelas. Termasuk playlist folder rapi, perbaikan suara Story HP, dan backsound sinematik Doa.",
+  "version": "0.2.9",
+  "notes": "GECut Studio v0.2.9 — tampilan web & desktop dipercantik lagi: menu grid warna-warni 8 menu di panel kiri (Story, Playlist, Photobooth, Doa, Al-Quran, Editor, Foto+Lagu, Lisensi) sekali klik langsung ke menunya, topbar kaca gradasi ungu-pink-hijau dengan logo gradasi, kartu panel beraksen warna per menu, preview berpola titik dengan cahaya pink, transport kaca, timeline dan playlist folder lebih hidup, hover terangkat. Termasuk poles HP v0.2.8, playlist folder, suara Story HP, backsound Doa.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.8/GECut-Studio-Update-0.2.8.exe",
-      "sha256": "6990c7e3f55eccabe46702ef0c5a63ec93330a3effb9431d183f955767c4e5d3",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.2.9/GECut-Studio-Update-0.2.9.exe",
+      "sha256": "d23c87e0c910c9867881154547df62337ed148bbcbba65cd74ab4c71608b20d8",
       "sizeMB": 5
     }
   }
