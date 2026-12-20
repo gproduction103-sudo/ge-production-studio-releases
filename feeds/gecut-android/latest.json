@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "notes": "GECut Studio v0.2.1 — lisensi Pro + Mode Pemilik tersimpan otomatis: kunci GCUT- dan token pemilik sekali masuk langsung terkunci di perangkat, update tidak meminta lagi. Harga Pro final: promo launching sampai 31 Des 2026 25/59/89/229rb (1/3/6 bulan/Lifetime), normal 35/79/119/279rb. Editor inti + Story + playlist tetap gratis tanpa watermark.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.1/GECut-Studio-Android-0.2.1.apk",
-  "sha256": "a1e5bb37ab60c028081bf65cf22743fff684aca64b31b7ce9e1d36f2568c6af4",
+  "version": "0.2.2",
+  "notes": "GECut Studio v0.2.2 — HP simpel: Story/Playlist/Lisensi di layar awal satu ketuk, Playlist gaya Spotify memutar lagu GE FULL utuh tanpa potongan (streaming remaster, tersimpan offline sesudah diputar/diunduh; hook hanya untuk Pakai untuk Story), galeri 15 gaya visualizer bisa diganti sesuai keinginan.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.2/GECut-Studio-Android-0.2.2.apk",
+  "sha256": "6b6529330332930a12c559e7f1eaa09e8b97fb66e3518752b87af22ee8f5477b",
   "sizeMB": 5
 }
