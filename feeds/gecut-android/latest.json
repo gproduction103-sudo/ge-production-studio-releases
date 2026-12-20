@@ -1,7 +1,7 @@
 {
-  "version": "0.2.9",
-  "notes": "GECut Studio v0.2.9 — tampilan web & desktop dipercantik lagi: menu grid warna-warni 8 menu di panel kiri (Story, Playlist, Photobooth, Doa, Al-Quran, Editor, Foto+Lagu, Lisensi) sekali klik langsung ke menunya, topbar kaca gradasi ungu-pink-hijau dengan logo gradasi, kartu panel beraksen warna per menu, preview berpola titik dengan cahaya pink, transport kaca, timeline dan playlist folder lebih hidup, hover terangkat. Termasuk poles HP v0.2.8, playlist folder, suara Story HP, backsound Doa.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.9/GECut-Studio-Android-0.2.9.apk",
-  "sha256": "2daa7bae49a644f7bece936cb6f98f0459a845c25b57dc88b93a46752ad64999",
+  "version": "0.3.0",
+  "notes": "GECut Studio v0.3.0 — mode Demo 5x bikin video: tombol Coba Demo Dulu di home HP, topbar web/desktop, dan panel Lisensi memasang proyek contoh (3 foto bawaan + teks + filter + backsound) sekali klik. Tanpa lisensi maks. 5x ekspor berhasil (Editor, Story, Photobooth, Doa & Dzikir, Foto+Lagu) tanpa watermark, sisa Demo tersisa X/5 tampil di home, topbar, panel Lisensi, dan sebelum ekspor; habis ekspor terblokir dengan ajakan beli lynk.id/gedigitalstudio + WA 085175425058. Lisensi Pro/Mode Pemilik aktif = ekspor tanpa batas. Sama persis di web, desktop Windows, dan HP Android (satu sumber UI). Termasuk poles lebar v0.2.9 dan poles HP v0.2.8.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.3.0/GECut-Studio-Android-0.3.0.apk",
+  "sha256": "8fd5bbc75160ff7827e229ab6063d0a3f80f28948ec0360e9f96a24a71d07f05",
   "sizeMB": 5
 }
