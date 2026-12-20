@@ -1,7 +1,7 @@
 {
-  "version": "0.2.5",
-  "notes": "GECut Studio v0.2.5 — perbaikan suara Story di HP: ketuk Putar backsound langsung bunyi (audio tidak lagi terkunci graph yang belum terbuka di Android), status jujur + tombol Coba Lagi Suara bila gagal, volume backsound lebih jelas, bahan video stok dibisukan agar lagu utama terdengar. Tulisan kredit sumber background ditutup — tidak menumpuk di video, nama sumber bahan tidak tampil di UI utama. Ikon desktop gunting ungu-pink tetap ikut.",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.5/GECut-Studio-Android-0.2.5.apk",
-  "sha256": "223e4278aa23e0b270a2006e743637276e5d85320d64dc5b60d35c8d8023da45",
+  "version": "0.2.6",
+  "notes": "GECut Studio v0.2.6 — perbaikan suara Story di HP putaran kedua: suara preview HP sekarang diputar langsung tanpa graph audio yang bisa dibisukan WebView Android, tombol Putar langsung berubah Berhenti saat video jalan, lagu katalog yang gagal diambil otomatis diganti backsound bawaan supaya story tidak bisu, baris diagnostik suara tampil di preview (sumber lagu + status), ekspor HP memakai buffer audio ter-decode. Playlist HP juga bunyi langsung, visualizer tetap bereaksi sungguhan.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.2.6/GECut-Studio-Android-0.2.6.apk",
+  "sha256": "eac82075cb0e4ed8978cd302448ed178b9e9211f44ce503b8e3eb913931a431e",
   "sizeMB": 5
 }
