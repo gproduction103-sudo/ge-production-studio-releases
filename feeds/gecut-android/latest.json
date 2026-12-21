@@ -1,7 +1,7 @@
 {
-  "version": "0.3.3",
-  "notes": "Playlist HP offline + tetap bunyi saat layar dikunci, kontrol headset & notifikasi",
-  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.3.3/GECut-Studio-Android-0.3.3.apk",
-  "sha256": "f5b95e99ce944099a23b84f7b0d8097245ebd2fa81b34b6707163f0bb32ef64b",
+  "version": "0.3.4",
+  "notes": "GECut Studio v0.3.4 — Paket Tren Akhir Tahun 2026 ke 2027: Kilas Balik 12 Bulan, Sambut 2027 Cahaya, Desember Dump, Papan Impian 2027, Film Penutup Tahun, Bunga Lembut. 8 filter, 8 frame Story, 8 template, 6 gaya teks, 4 transisi, 4 gerak, kata story akhir tahun.",
+  "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-android-v0.3.4/GECut-Studio-Android-0.3.4.apk",
+  "sha256": "016cab54d1ef2b34d6e122511645a469862933ebe394effd8a288223d770d951",
   "sizeMB": 5
 }
