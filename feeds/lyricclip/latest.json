@@ -1,11 +1,11 @@
 {
-  "version": "0.9.10",
-  "notes": "GE LyricClip Studio v0.9.10 — perbaikan upload otomatisasi: channelRowId kini dikirim dari daftar channel pemilik (render selesai tidak lagi gagal upload), item yang sudah render lanjut upload tanpa render ulang.",
+  "version": "0.9.11",
+  "notes": "GE LyricClip Studio v0.9.11 — perbaikan render otomatisasi macet di tray: backgroundThrottling mati, timeout per klip stok + fallback, log kemajuan render di panel, watchdog render menghentikan render macet bersih dan item dicoba lagi poll berikut.",
   "packages": {
     "win": {
       "kind": "exe-transisi",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.10/GE-LyricClip-Studio-Pasang-Update-0.9.10.exe",
-      "sha256": "84e66165ebeb5b08c25868e5fa2004d723c4f2250bca48152f91208464816843",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.11/GE-LyricClip-Studio-Pasang-Update-0.9.11.exe",
+      "sha256": "f603f85b607e21b9a0164c6c3d2effdd6bacc324087f93795512e8597dd0aecc",
       "sizeMB": 5.08
     }
   }
