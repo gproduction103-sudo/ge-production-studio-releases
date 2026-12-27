@@ -1,11 +1,11 @@
 {
-  "version": "0.9.14",
-  "notes": "GE LyricClip Studio v0.9.14 — perbaikan otomatisasi: detail klaim Content ID yang tidak tersedia via API bukan lagi dianggap peringatan; video terjadwal tidak gagal karenanya, penolakan nyata tetap menghentikan item.",
+  "version": "0.9.15",
+  "notes": "GE LyricClip Studio v0.9.15 — perbaikan jalur update tombol di aplikasi: tanda sehat ditulis sebelum kunci instance seperti aplikasi GE lain, update berikutnya tanpa zip/install manual.",
   "packages": {
     "win": {
       "kind": "exe-transisi",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.14/GE-LyricClip-Studio-Pasang-Update-0.9.14.exe",
-      "sha256": "19521695cbf04bfb5cc6b3abd745fd65485b630edd43a5c90b38a395bf7e4cd7",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.15/GE-LyricClip-Studio-Pasang-Update-0.9.15.exe",
+      "sha256": "453c19fb144bb927bb2ccff5e7ddb7798eaa7e52bd65c21fa4e895b81e65b0e1",
       "sizeMB": 5.08
     }
   }
