@@ -1,11 +1,11 @@
 {
-  "version": "0.9.9",
-  "notes": "GE LyricClip Studio v0.9.9 — update otomatis desktop kini jalan lewat tombol Update (feed khusus LyricClip), perbaikan antrean otomatisasi r4, pesan cek update web tidak muncul lagi di desktop.",
+  "version": "0.9.10",
+  "notes": "GE LyricClip Studio v0.9.10 — perbaikan upload otomatisasi: channelRowId kini dikirim dari daftar channel pemilik (render selesai tidak lagi gagal upload), item yang sudah render lanjut upload tanpa render ulang.",
   "packages": {
     "win": {
       "kind": "exe-transisi",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.9/GE-LyricClip-Studio-Pasang-Update-0.9.9.exe",
-      "sha256": "7473139bdf88ff8d4b0c11c0a6b6750604572cb5d4cd36e2c6b87cc96fe7d1c8",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.10/GE-LyricClip-Studio-Pasang-Update-0.9.10.exe",
+      "sha256": "84e66165ebeb5b08c25868e5fa2004d723c4f2250bca48152f91208464816843",
       "sizeMB": 5.08
     }
   }
