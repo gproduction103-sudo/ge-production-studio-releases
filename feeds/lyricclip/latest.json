@@ -1,11 +1,11 @@
 {
-  "version": "0.9.12",
-  "notes": "GE LyricClip Studio v0.9.12 — perbaikan health-check update: tanda sehat ditulis sedini mungkin saat aplikasi mulai, installer memastikan proses lama benar-benar mati sebelum membuka versi baru, batas tunggu tanda sehat 120 detik dengan log kemajuan di jendela pemasang.",
+  "version": "0.9.13",
+  "notes": "GE LyricClip Studio v0.9.13 — perbaikan update: tanda sehat ditulis ke semua path kandidat (folder aplikasi portabel + AppData), nama aplikasi dipaku, dan update dari aplikasi portabel memasang ke folder portabel yang sedang berjalan.",
   "packages": {
     "win": {
       "kind": "exe-transisi",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.12/GE-LyricClip-Studio-Pasang-Update-0.9.12.exe",
-      "sha256": "a2f882f73bd2bb11d6814b093a48162feb2d395c8325800539a0b054cc490052",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.13/GE-LyricClip-Studio-Pasang-Update-0.9.13.exe",
+      "sha256": "5afde07d3840d6281dceb61121838c56832cf03e2713ea3f9ec481a635a42e93",
       "sizeMB": 5.08
     }
   }
