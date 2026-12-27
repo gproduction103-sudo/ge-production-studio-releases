@@ -1,11 +1,11 @@
 {
-  "version": "0.9.13",
-  "notes": "GE LyricClip Studio v0.9.13 — perbaikan update: tanda sehat ditulis ke semua path kandidat (folder aplikasi portabel + AppData), nama aplikasi dipaku, dan update dari aplikasi portabel memasang ke folder portabel yang sedang berjalan.",
+  "version": "0.9.14",
+  "notes": "GE LyricClip Studio v0.9.14 — perbaikan otomatisasi: detail klaim Content ID yang tidak tersedia via API bukan lagi dianggap peringatan; video terjadwal tidak gagal karenanya, penolakan nyata tetap menghentikan item.",
   "packages": {
     "win": {
       "kind": "exe-transisi",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.13/GE-LyricClip-Studio-Pasang-Update-0.9.13.exe",
-      "sha256": "5afde07d3840d6281dceb61121838c56832cf03e2713ea3f9ec481a635a42e93",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.14/GE-LyricClip-Studio-Pasang-Update-0.9.14.exe",
+      "sha256": "19521695cbf04bfb5cc6b3abd745fd65485b630edd43a5c90b38a395bf7e4cd7",
       "sizeMB": 5.08
     }
   }
