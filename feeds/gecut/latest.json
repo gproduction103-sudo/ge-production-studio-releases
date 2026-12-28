@@ -1,11 +1,11 @@
 {
-  "version": "0.3.4",
-  "notes": "GECut Studio v0.3.4 — Paket Tren Akhir Tahun 2026 ke 2027: Kilas Balik 12 Bulan, Sambut 2027 Cahaya, Desember Dump, Papan Impian 2027, Film Penutup Tahun, Bunga Lembut. 8 filter, 8 frame Story, 8 template, 6 gaya teks, 4 transisi, 4 gerak, kata story akhir tahun.",
+  "version": "0.3.5",
+  "notes": "GECut Studio v0.3.5 — Paket Tren Penutup 2026 & Era Baru 2027: Adegan Penutup 32 Momen, Penutup Kaset Jadul, Januari vs Desember, Usaha Setahun, Pelajaran 2026, Hari Biasa Tiap Bulan, Era Baru 2027, Wrapped Versiku. 8 filter, 8 frame Story, 8 template, 6 gaya teks, 4 transisi, 4 gerak, kata story penutup & era baru.",
   "packages": {
     "win": {
       "kind": "exe",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.3.4/GECut-Studio-Update-0.3.4.exe",
-      "sha256": "166a67f3c82bd6e3aa1e9dca442e6236032afc4cdcb52ffd90cd2612c7eebe8f",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/gecut-v0.3.5/GECut-Studio-Update-0.3.5.exe",
+      "sha256": "eac60d6a352ae0ab5a570b7927ef5124fec4d2d7aee6f73d69671da6d8f13a87",
       "sizeMB": 5
     }
   }
