@@ -1,11 +1,11 @@
 {
-  "version": "0.9.15",
-  "notes": "GE LyricClip Studio v0.9.15 — perbaikan jalur update tombol di aplikasi: tanda sehat ditulis sebelum kunci instance seperti aplikasi GE lain, update berikutnya tanpa zip/install manual.",
+  "version": "0.9.16",
+  "notes": "GE LyricClip Studio v0.9.16 — perbaikan update: tanda sehat tidak lagi menggagalkan update; tukar isi aplikasi berhasil langsung SELESAI tanpa rollback.",
   "packages": {
     "win": {
       "kind": "exe-transisi",
-      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.15/GE-LyricClip-Studio-Pasang-Update-0.9.15.exe",
-      "sha256": "453c19fb144bb927bb2ccff5e7ddb7798eaa7e52bd65c21fa4e895b81e65b0e1",
+      "url": "https://github.com/gproduction103-sudo/ge-production-studio-releases/releases/download/lyricclip-v0.9.16/GE-LyricClip-Studio-Pasang-Update-0.9.16.exe",
+      "sha256": "984fde24665313069a556837f07f7c70175f07798da63c0bde3aca1b349f7e37",
       "sizeMB": 5.08
     }
   }
